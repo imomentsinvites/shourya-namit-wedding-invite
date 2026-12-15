@@ -178,19 +178,19 @@ export default function App() {
           <h2 className="script-heading" data-reveal>The celebration begins</h2>
           <p className="scene-subtitle" data-reveal>One beautiful date. A lifetime of memories.</p>
           <ScratchCard />
-          <p className="scratch-caption" data-reveal>Gently scratch to uncover the special dates</p>
-          <a className="scroll-link" href="#festivities">
+          <p className="scratch-caption" data-reveal>Gently scratch to uncover the special date</p>
+          <a className="scroll-link" href="#wedding-day">
             <span>SCROLL TO EXPLORE</span><ArrowDown size={18} />
           </a>
         </div>
         <SceneParticles type="rose" count={6} />
       </section>
 
-      <section className="festivities-intro" id="festivities">
+      <section className="festivities-intro" id="wedding-day">
         <div className="intro-flourish" data-reveal>✦ ✦ ✦</div>
-        <span className="eyebrow" data-reveal>CELEBRATION DIARIES · ONE UNFORGETTABLE JOURNEY</span>
-        <h2 className="script-heading" data-reveal>The Wedding Festivities</h2>
-        <p data-reveal>Come together for rituals, laughter, music and moments to treasure forever.</p>
+        <span className="eyebrow" data-reveal>THE WEDDING DAY · 18 JANUARY 2027</span>
+        <h2 className="script-heading" data-reveal>The Wedding Day</h2>
+        <p data-reveal>Join us as Shourya and Namit begin their forever.</p>
       </section>
 
       <div className="event-story">
@@ -201,13 +201,13 @@ export default function App() {
 
       <section className="venue-scene" id="venue">
         <div className="venue-ornament" aria-hidden="true">✦</div>
-        <span className="eyebrow" data-reveal>ONE BEAUTIFUL PLACE · FOUR DAYS OF MEMORIES</span>
+        <span className="eyebrow" data-reveal>ONE BEAUTIFUL PLACE · ONE UNFORGETTABLE DAY</span>
         <h2 className="script-heading" data-reveal>The Venue</h2>
         <div className="venue-card" data-reveal>
           <div className="venue-card-flourish">✧</div>
           <h3>{venueDetails.name}</h3>
           <p>{venueDetails.address}</p>
-          <span className="venue-note">The destination for all four celebrations</span>
+          <span className="venue-note">We look forward to welcoming you</span>
           <a className="venue-map-link" href={venueDetails.mapUrl} target="_blank" rel="noreferrer">
             <MapPin size={16} /> VIEW LOCATION <ExternalLink size={13} />
           </a>
