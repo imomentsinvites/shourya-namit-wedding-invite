@@ -90,7 +90,7 @@ export default function ScratchCard() {
         <strong>18 January 2027</strong>
         <small>The beginning of forever</small>
       </div>
-      {!revealed&&<canvas ref={canvasRef} className="scratch-foil" aria-label="Scratch to reveal the wedding dates"
+      {!revealed&&<canvas ref={canvasRef} className="scratch-foil" aria-label="Scratch to reveal the wedding date"
         onPointerDown={e=>{drawing.current=true;lastPoint.current=null;e.currentTarget.setPointerCapture(e.pointerId);eraseAt(e);}}
         onPointerMove={eraseAt}
         onPointerUp={()=>{drawing.current=false;lastPoint.current=null;}}
