@@ -101,6 +101,6 @@ export default function ScratchCard() {
       ? <button type="button" className="scratch-bottom-note" onClick={saveTheDate} aria-label="A date to remember: add the wedding to your calendar">
           A date to remember <small>Add to calendar</small>
         </button>
-      : <span className="scratch-bottom-note">Use your finger to gently scratch</span>}
+      : <span className="Gently Scratch</span>}
   </div>;
 }
