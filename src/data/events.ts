@@ -1,5 +1,5 @@
 export type WeddingEvent = {
-  id: "tilak" | "engagement-sangeet" | "haldi" | "wedding";
+  id: "wedding";
   dateLabel: string;
   title: string;
   time: string;
@@ -10,30 +10,6 @@ export type WeddingEvent = {
 };
 
 export const events: WeddingEvent[] = [
-  {
-    id: "tilak",
-    dateLabel: "Sunday · 17 January 2027",
-    title: "Tilak",
-    time: "1:00 PM",
-    eyebrow: "A day of blessings & traditions",
-    particle: "rose",
-  },
-  {
-    id: "engagement-sangeet",
-    dateLabel: "Sunday · 17 January 2027",
-    title: "Engagement & Sangeet",
-    time: "5:00 PM",
-    eyebrow: "An evening of music & celebration",
-    particle: "rose",
-  },
-  {
-    id: "haldi",
-    dateLabel: "Monday · 18 January 2027",
-    title: "Haldi",
-    time: "10:00 AM",
-    eyebrow: "Sunshine, smiles & blessings",
-    particle: "marigold",
-  },
   {
     id: "wedding",
     dateLabel: "Monday · 18 January 2027",
